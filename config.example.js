@@ -7,5 +7,6 @@ export const CONFIG = {
   CURRENCY: "جنيه",
   EMAIL_FUNCTION_ENABLED: true,
   EMAIL_FUNCTION_NAME: "send-email",
-  BRAND: "C73"
+  BRAND: "C73",
+  SUPABASE_SERVICE_ROLE_KEY = "sb_secret_mP-wmVsvu0_MjlpByshh7w_PjbmuyUW"
 };
